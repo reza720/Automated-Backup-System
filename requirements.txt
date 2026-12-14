@@ -1,0 +1,9 @@
+boto3
+python-dotenv
+
+
+
+# Compelete env 
+# Write Scripts
+# Test with data
+# Write Readme
